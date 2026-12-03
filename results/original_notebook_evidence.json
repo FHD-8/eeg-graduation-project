@@ -1,0 +1,45 @@
+[
+  {
+    "source": "Gender_mod.ipynb",
+    "cell_index": 17,
+    "accuracy": 99.74160206718346,
+    "confusion_matrix": [
+      [
+        193,
+        1
+      ],
+      [
+        0,
+        193
+      ]
+    ],
+    "n_test": 387,
+    "status": "Verified saved notebook output; not rerun"
+  },
+  {
+    "source": "Lobe_Gender_Classification.ipynb",
+    "cell_index": 2,
+    "results": {
+      "Frontal Lobe": "100.00",
+      "Parietal Lobe": "96.90",
+      "Temporal Lobe": "91.47",
+      "Central Region": "88.89",
+      "Occipital Lobe": "74.68"
+    },
+    "status": "Saved notebook output; historical index-based regions need anatomical review",
+    "limitation": "same participants across sessions"
+  },
+  {
+    "source": "Lobe_Gender_Classification.ipynb",
+    "cell_index": 4,
+    "results": {
+      "Central Region": "63.45",
+      "Frontal Lobe": "61.38",
+      "Temporal Lobe": "60.69",
+      "Occipital Lobe": "53.79",
+      "Parietal Lobe": "45.52"
+    },
+    "status": "Saved notebook output; historical index-based regions need anatomical review",
+    "limitation": "cell 4 unseen cohort contains males only"
+  }
+]

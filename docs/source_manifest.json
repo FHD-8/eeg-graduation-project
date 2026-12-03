@@ -1,0 +1,62 @@
+[
+  {
+    "file": "eeg_data (1).ipynb",
+    "sha256": "98666b24c928566a4504c1f569cb4ff544dbf2b15a198c116b1dc167c9d193ea",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "EEG_Subject_Identification_4_Lobes_Colab_(2).ipynb",
+    "sha256": "4d222b0781d79484cc4edc8cb0f346ad64ccaf6fffb86e54fda59d25883a846f",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "Gender_mod.ipynb",
+    "sha256": "135d1fb687fd7a00e0644e32e39bf7e4da5ee9beeb21913a5c2c4e3c66f57c28",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "Lobe_Gender_Classification.ipynb",
+    "sha256": "fbba8203101175cb29287fa07905c1eeb126c149eea4a05128a889dcd69dedd3",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "CEN493_Report_v5_Updated.pdf",
+    "sha256": "1462d2c50de1f570b89c11871f720ce62e131a4429730c37a1da59cbf6097b69",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "all_run_metrics.csv",
+    "sha256": "41c6e54fea3380eaf6013e64b41c122dbf7aac787aebca40ced7836d08b7daa9",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "01_Gender_best_lobe_Paired.ipynb",
+    "sha256": "0a972872d6397e49c65a3a023b49ed3ab7c71e187ce845cd83eebd36ae6cef54",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "02_Subject_ID_best_lobe_Paired.ipynb",
+    "sha256": "77d15d8efaac3c28fc45e8c8cedd1462e9b15d79a5c0600861ca5deb96a4b21c",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "03_Gender_classification_full_brain_Paired.ipynb",
+    "sha256": "70d0824fb5d9544e593c9d83e334243c58d44c6317de29bc63882fb3e2fdcc29",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "04_Gender_left_right_lobes_Paired.ipynb",
+    "sha256": "b4158cae60207118b7153c39bf6c8d0f69e0e493a115f305850f26c8b4e51b5d",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "05_Subject_ID_left_right_lobes_Paired.ipynb",
+    "sha256": "500b2d89274f694c4f27f17c87e7e0bd74ffa76849f90feb0332ae9f49fbf988",
+    "role": "reference only; original not distributed"
+  },
+  {
+    "file": "06_Subject_Identification_full_brain_Paired.ipynb",
+    "sha256": "a7dfc420c98106793d1e36c7fe19d35fe9d0f2027186de7c085b0d78ad238899",
+    "role": "reference only; original not distributed"
+  }
+]

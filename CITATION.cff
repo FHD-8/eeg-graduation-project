@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this project and the upstream dataset paper; see docs/ATTRIBUTION.md."
+title: "Investigating EEG Brain Signals and Deeply Analyzing Human Identity"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Alshehri
+    given-names: Mohammed Saleh
+  - family-names: Alassadi
+    given-names: Fahad Obaid
+  - family-names: Alfawaz
+    given-names: Abdullah Ibrahim
+abstract: "Graduation-project demonstration comparing CNN and ShallowFBCSPNet with evidence provenance and private inference support."
